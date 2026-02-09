@@ -1,0 +1,92 @@
+.services-section {
+  padding: 80px 40px;
+  background-color: #4481d1;
+}
+
+.services-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: #0b3c91;
+  margin-bottom: 50px;
+}
+
+.service-slide {
+  padding: 15px;
+}
+
+.service-card {
+  background: #ffffff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+}
+
+/* Image */
+.service-card img {
+  width: 80%;
+  height: 100;
+  object-fit: cover;
+}
+
+/* Content */
+.service-content {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Service title button */
+.service-title-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 600;
+  color: #0b3c91;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+
+.service-title-btn:hover {
+  text-decoration: underline;
+}
+
+/* Read more button */
+.read-more-btn {
+  background: #0b3c91;
+  color: #ffffff;
+  border: none;
+  padding: 10px 18px;
+  font-size: 14px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.read-more-btn span {
+  transition: transform 0.3s ease;
+}
+
+.read-more-btn:hover span {
+  transform: translateX(4px);
+}
+
+.read-more-btn:hover {
+  background: #08306b;
+}
+
+/* Slick dots */
+.slick-dots li button:before {
+  font-size: 12px;
+  color: #0b3c91;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #ffb703;
+}
