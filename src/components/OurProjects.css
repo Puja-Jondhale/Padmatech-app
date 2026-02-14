@@ -1,3 +1,15 @@
+/* Apply Times New Roman to entire Projects section */
+.projects-section,
+.projects-section * {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.projects-title,
+.projects-right h3 {
+  font-weight: bold;
+}
+
+
 .projects-section {
   padding: 70px 20px;
   background-color: #f4f6f8;

@@ -1,3 +1,8 @@
+.valued-customers,
+.valued-customers * {
+  font-family: "Times New Roman", Times, serif;
+}
+
 .valued-customers {
   background: #f5f7fa;
   padding: 60px 40px;

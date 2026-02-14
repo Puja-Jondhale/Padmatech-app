@@ -4,7 +4,7 @@ import "./WhyChooseUs.css";
 const WhyChooseUs = () => {
   return (
     <section className="why-choose-us" id="why-choose-us">
-      <h2 className="why-title">Why Choose Us</h2>
+    <h2 className="why-title">Why Choose Us</h2>
 
       <div className="why-container">
         {/* LEFT IMAGE */}

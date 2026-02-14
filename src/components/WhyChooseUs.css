@@ -1,3 +1,16 @@
+/* Apply Times New Roman to entire section */
+.why-choose-us,
+.why-choose-us * {
+  font-family: "Times New Roman", Times, serif;
+}
+
+.why-title {
+  text-align: center;
+  font-weight: bold;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
 .why-container {
   display: flex;
   flex-wrap: wrap;
@@ -38,8 +51,8 @@
   display: flex;
   align-items: flex-start;
   margin-bottom: 15px;
-  text-decoration-color: white;
-  text-color:white;
+  text-decoration-color: rgb(11, 9, 9);
+color: rgb(24, 7, 7);
 }
 
 .why-right .icon {

@@ -1,36 +1,71 @@
-.services-section {
-  padding: 80px 40px;
-  background-color: #4481d1;
+/* Fonts */
+.services-section,
+.services-section * {
+  font-family: "Times New Roman", Times, serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
+.services-title,
+.service-title-btn {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+}
+
+/* Section */
+.services-section {
+  padding: 50px 30px 0; /* Top 50px, bottom 0 */
+  background-color: skyblue;
+}
+
+/* Heading */
 .services-title {
   text-align: center;
-  font-size: 36px;
+  font-size: 34px;
   font-weight: 700;
   color: #0b3c91;
-  margin-bottom: 50px;
+  margin-bottom: 15px; /* Space between heading and slider */
 }
 
-.service-slide {
-  padding: 15px;
+/* Slider adjustments */
+.services-section .slick-slider,
+.services-section .slick-list,
+.services-section .slick-track {
+  margin: 0;
+  padding: 0;
 }
 
+.services-section .slick-slide {
+  padding: 0 15px; /* spacing between slides */
+  margin: 0;       /* remove extra bottom margin */
+}
+
+.services-section .slick-dots {
+  margin: 0;       /* remove default margin below slides */
+  padding: 0;      /* remove default padding */
+  bottom: 0;       /* stick dots to the bottom */
+}
+
+/* Service card */
+.service-slide,
 .service-card {
-  background: #ffffff;
-  border-radius: 8px;
-  overflow: hidden;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
-  transition: transform 0.3s ease;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
 }
 
+/* Card hover effect */
 .service-card:hover {
   transform: translateY(-6px);
 }
 
 /* Image */
 .service-card img {
-  width: 80%;
-  height: 100;
+  width: 100%;
+  height: 200px;
   object-fit: cover;
 }
 
@@ -38,9 +73,13 @@
 .service-content {
   padding: 20px;
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
 }
 
-/* Service title button */
+/* Buttons */
 .service-title-btn {
   background: none;
   border: none;
@@ -48,42 +87,29 @@
   font-weight: 600;
   color: #0b3c91;
   cursor: pointer;
-  margin-bottom: 12px;
+  margin-bottom: 20px;
 }
 
 .service-title-btn:hover {
   text-decoration: underline;
 }
 
-/* Read more button */
 .read-more-btn {
-  background: #0b3c91;
-  color: #ffffff;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
   border: none;
-  padding: 10px 18px;
-  font-size: 14px;
-  border-radius: 4px;
   cursor: pointer;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
 }
 
-.read-more-btn span {
-  transition: transform 0.3s ease;
-}
-
-.read-more-btn:hover span {
-  transform: translateX(4px);
-}
-
-.read-more-btn:hover {
-  background: #08306b;
+.readmore:hover {
+  text-decoration: underline;
 }
 
 /* Slick dots */
 .slick-dots li button:before {
-  font-size: 12px;
+  font-size: 10px;
   color: #0b3c91;
 }
 

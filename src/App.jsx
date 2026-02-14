@@ -9,18 +9,24 @@ import OurServices from "./components/OurServices";
 import OurProjects from "./components/OurProjects";
 import WhyChooseUs from "./components/WhyChooseUs";
 import TheValuedCustomers from "./components/TheValuedCustomers";
-import OurCompanyLocations from "./components/OurCompanyLocations";
 import About from "./components/About";
 import OurCertification from "./components/OurCertification";
+import FacilitiesUnit1 from "./components/Facilities/Unit1";
+import FacilitiesUnit2 from "./components/Facilities/Unit2";
+import FacilitiesUnit3 from "./components/Facilities/Unit3";
+
+//import VarshaNawale from "./components/VarshaNawale";
+//import KishorNawale from "./components/KishorNawale";
+//import SomnathNawale from "./components/SomnathNawale";
 
 import "./App.css";
+
 function App() {
   return (
     <Router>
       <Header />
 
       <Routes>
-        {/* HOME PAGE */}
         <Route
           path="/"
           element={
@@ -31,14 +37,20 @@ function App() {
               <OurProjects />
               <WhyChooseUs />
               <TheValuedCustomers />
-              <OurCompanyLocations />
             </>
           }
         />
 
-        {/* ABOUT PAGE */}
         <Route path="/about" element={<About />} />
-        <Route path="/OurCertification" element={<OurCertification/>}/>
+        <Route path="/ourcertification" element={<OurCertification />} />
+
+        <Route path="/facilities/unit1" element={<FacilitiesUnit1 />} />
+        <Route path="/facilities/unit2" element={<FacilitiesUnit2 />} />
+       <Route path="/facilities/unit3" element={<FacilitiesUnit3 />} />
+     {/*   <Route path="/team/varsha-nawale" element={<VarshaNawale />} />
+        <Route path="/team/kishor-nawale" element={<KishorNawale />} />
+        <Route path="/team/somnath-nawale" element={<SomnathNawale />} />*/  }
+
       </Routes>
 
       <Footer />
